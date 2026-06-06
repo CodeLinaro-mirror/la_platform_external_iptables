@@ -7,11 +7,12 @@ third_party {
     type: HOMEPAGE
     value: "https://netfilter.org/projects/iptables/index.html"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "git://git.netfilter.org/iptables"
+    version: "0506bea1dcc8f12d94e7c32bf2fb04abb3fdd269"
+    closest_version: "v1.8.11"
   }
-  version: "v1.8.11"
   last_upgrade_date { year: 2025 month: 3 day: 4 }
   license_type: RESTRICTED
 }
